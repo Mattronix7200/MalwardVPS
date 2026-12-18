@@ -11,13 +11,13 @@ A new commit is created only when at least one database version changes.
 <!-- VPS_DATABASE_STATUS:START -->
 | Database | Version | Change detected (UTC) |
 | --- | --- | --- |
-| Database bundle | `1.1.0.928.121726` | 2026-12-17 20:40 UTC |
-| VPS signatures | `1.2.1.656.121726` | 2026-12-17 20:40 UTC |
-| Trusted entries | `1.0.1.661.121726` | 2026-12-17 20:40 UTC |
-| Malicious URL database | `1.1.2.43.121726` | 2026-12-17 20:40 UTC |
-| Heuristic rules | `1.0.1.276.121726` | 2026-12-17 20:40 UTC |
-| Bot IP database | `1.0.1.498.121726` | 2026-12-17 20:40 UTC |
-| URL cache | `1.0.1.488.121726` | 2026-12-17 20:40 UTC |
+| Database bundle | `1.1.0.932.121826` | 2026-12-18 00:51 UTC |
+| VPS signatures | `1.2.1.660.121826` | 2026-12-18 00:51 UTC |
+| Trusted entries | `1.0.1.665.121826` | 2026-12-18 00:51 UTC |
+| Malicious URL database | `1.1.2.47.121826` | 2026-12-18 00:51 UTC |
+| Heuristic rules | `1.0.1.280.121826` | 2026-12-18 00:51 UTC |
+| Bot IP database | `1.0.1.502.121826` | 2026-12-18 00:51 UTC |
+| URL cache | `1.0.1.492.121826` | 2026-12-18 00:51 UTC |
 <!-- VPS_DATABASE_STATUS:END -->
 
 ## How updates work
